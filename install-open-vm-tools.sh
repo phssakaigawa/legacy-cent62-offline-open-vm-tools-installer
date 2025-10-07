@@ -68,7 +68,7 @@ log_info ""
 RPM_FILES=$(find "$RPM_DIR" -name "*.rpm" | tr '\n' ' ')
 
 log_info "RPMパッケージをインストール中..."
-if rpm -Uvh --replacepkgs --replacefiles $RPM_FILES; then
+if rpm -Uvh --replacepkgs --replacefiles "$RPM_FILES"; then
     log_info "RPMパッケージのインストールが完了しました"
 else
     log_error "RPMパッケージのインストールに失敗しました"
