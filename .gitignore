@@ -1,0 +1,26 @@
+# RPMファイル（バイナリファイルはGitで管理しない）
+rpms/*.rpm
+
+# システムファイル
+.DS_Store
+Thumbs.db
+
+# エディタ関連
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.bak
+
+# 圧縮ファイル
+*.tar.gz
+*.zip
+*.tar.bz2
+*.tar.xz
